@@ -2,9 +2,18 @@
 
 Oktaax is an OpenSwoole-based framework designed for building high-performance PHP applications. It offers a lightweight, developer-friendly alternative to traditional frameworks by taking full advantage of OpenSwoole's coroutine capabilities. Whether you're building an HTTP server, WebSocket server, or running Laravel applications, Oktaax makes it easier and faster.
 
+## Installation
+
+```
+composer install jefyokta/oktaax
+```
+
+
 
 ## Support laravel application
+
 You can run your laravel application with oktaax as octane alternative.
+compatible with: laravel 10+
 
 ```php
 <?php
