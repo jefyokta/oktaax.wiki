@@ -3,7 +3,7 @@
 Oktaax is an OpenSwoole-based framework designed for building high-performance PHP applications. It offers a lightweight, developer-friendly alternative to traditional frameworks by taking full advantage of OpenSwoole's coroutine capabilities. Whether you're building an HTTP server, WebSocket server, or running Laravel applications, Oktaax makes it easier and faster.
 
 
-![Version](https://img.shields.io/badge/version-v2.0.0-blue)  
+![Version](https://img.shields.io/badge/version-v3beta-blue)  
 ![PHP](https://img.shields.io/badge/php-8.1%2B-blue)  
 ![OpenSwoole](https://img.shields.io/badge/OpenSwoole-Compatible-orange)  
 ![MIT License](https://img.shields.io/badge/license-MIT-green)  
@@ -78,7 +78,7 @@ $app->listen(3000);
 ### Rendering With Blade
 
 Oktaax supports Blade, the default Laravel template engine. Configuration for Blade is already set up, but you can customize it to suit your needs.
-```
+```php
 <?php
 
 $app = new Oktaax;
