@@ -49,8 +49,6 @@ Build an HTTP server using familiar and expressive syntax:
 ```php
 <?php
 
-$app = oktaax();
-
 $app = new Oktaax;
 
 $app
@@ -88,6 +86,29 @@ $app->blade(new BladeConfig(
     cacheDir: "views/cache",
     functionDir: "mybladefunction.php"
 ));
+
+
+```
+
+### Request Validation
+
+```php
+
+use Oktaax\Http\Request;
+use Oktaax\Http\Response;
+
+$app->post("/user",function(Request $request, Response $response)
+   {
+   [$data,$err] =  $request->validate(['name'=>'required|max:100','email'=>'required|email','password'=>'required|min:8')->getAll();
+
+   if(null !== $err){
+   //handle error here
+   }
+   User::create($data);
+   $response->end('ok');
+
+   }
+
 
 
 ```
